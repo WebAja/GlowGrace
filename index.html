@@ -1,202 +1,613 @@
-<!-- index.html -->
 <!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Glow & Grace Beauty Salon | Perawatan Rambut, Wajah & Kuku di Bantul</title>
+    <title>Glamour Beauty Salon - Tampil Cantik & Percaya Diri</title>
     
-    <!-- Meta SEO -->
-    <meta name="description" content="Nikmati perawatan kecantikan segar dan premium di Glow & Grace Beauty Salon Bantul, Yogyakarta. Layanan profesional Hair Styling, Facial Skincare, Manicure & Pedicure.">
-    <meta name="keywords" content="salon kecantikan bantul, salon yogyakarta, hair styling, facial skincare, manicure pedicure, glow and grace">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://www.glowandgracebeauty.com">
-
-    <!-- Open Graph SEO -->
-    <meta property="og:title" content="Glow & Grace Beauty Salon - Pancarkan Kecantikan Alami yang Segar">
-    <meta property="og:description" content="Perawatan kecantikan lengkap dengan suasana segar dan pelayanan profesional di Bantul, Yogyakarta.">
-    <meta property="og:type" content="website">
-    <meta property="og:image" content="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=80">
-
-    <!-- Fonts & Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts (Plus Jakarta Sans) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     
-    <!-- CSS External -->
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Swiper.js CSS (untuk Slider Paket & Testimoni) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    
+    <!-- External CSS -->
     <link rel="stylesheet" href="style.css">
-
-    <!-- Schema Structured Data SEO -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "BeautySalon",
-      "name": "Glow & Grace Beauty Salon",
-      "image": "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=80",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Jl. Kecantikan Utama No. 45",
-        "addressLocality": "Bantul",
-        "addressRegion": "Yogyakarta",
-        "addressCountry": "ID"
-      },
-      "telephone": "+6281234567890",
-      "openingHours": "Mo-Su 09:00-20:00",
-      "priceRange": "$$"
-    }
-    </script>
 </head>
 <body>
 
-    <!-- Header Navbar -->
-    <header class="navbar-header" id="header">
-        <div class="nav-container">
-            <a href="#home" class="logo">
-                <i class="fa-solid fa-leaf logo-icon"></i>
-                <span class="logo-text">Glow & Grace</span>
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container navbar-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-spa"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="brand-name">Glamour</span>
+                    <span class="brand-sub">BEAUTY SALON</span>
+                </div>
             </a>
-            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka Menu Navigasi">
-                <i class="fa-solid fa-bars"></i>
-            </button>
-            <nav class="nav-menu" id="navMenu">
-                <a href="#home" class="nav-link active">Beranda</a>
-                <a href="#services" class="nav-link">Layanan</a>
-                <a href="#contact" class="nav-link">Kontak</a>
-                <a href="https://wa.me/6281234567890?text=Halo%20Glow%20%26%20Grace,%20saya%20ingin%20booking%20perawatan." class="nav-btn-mobile" target="_blank" rel="noopener noreferrer">Booking Now</a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#" class="nav-link">Beranda</a>
+                <a href="#tentang" class="nav-link">Tentang Kami</a>
+                <a href="#paket" class="nav-link">Paket</a>
+                <a href="#testimoni" class="nav-link">Testimoni</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <a href="#kontak" class="nav-link">Kontak</a>
+                <a href="https://wa.me/6281234567890" target="_blank" class="btn btn-primary btn-mobile-only">
+                    <i class="fa-brands fa-whatsapp"></i> Booking via WhatsApp
+                </a>
             </nav>
+
+            <div class="header-action">
+                <a href="https://wa.me/6281234567890" target="_blank" class="btn btn-primary">
+                    <i class="fa-brands fa-whatsapp"></i> Booking via WhatsApp
+                </a>
+                <button class="hamburger" id="hamburger-btn" aria-label="Toggle Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
         </div>
     </header>
 
-    <main>
-        <!-- Hero Section -->
-        <section class="hero-section" id="home">
-            <div class="hero-container">
-                <div class="hero-content">
-                    <span class="hero-tag"><i class="fa-solid fa-sparkles"></i> Fresh & Vibrant Beauty</span>
-                    <h1 class="hero-title">Pancarkan Kecantikan Alami Anda yang Segar!</h1>
-                    <p class="hero-desc">Rasakan pengalaman perawatan kecantikan penuh energi dengan bahan-bahan alami premium dan suasana yang menyegarkan tubuh serta pikiran Anda.</p>
-                    <a href="https://wa.me/6281234567890?text=Halo%20Glow%20%26%20Grace,%20saya%20ingin%20booking%20perawatan." class="btn-primary" target="_blank" rel="noopener noreferrer">
-                        <span>Booking Now!</span>
-                        <i class="fa-solid fa-arrow-right"></i>
+    <!-- HERO SECTION -->
+    <section id="beranda" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content reveal">
+                <div class="pill-tag">
+                    <span>✨ Tampil Cantik, Percaya Diri Setiap Hari</span>
+                    <i class="fa-solid fa-xmark pill-close"></i>
+                </div>
+                <h1 class="hero-title">
+                    Salon Kecantikan & <br>
+                    <span class="text-pink">Perawatan Rambut</span>
+                </h1>
+                <p class="hero-desc">
+                    Kami hadir untuk memberikan perawatan terbaik bagi kecantikan dan kesehatan rambut Anda dengan layanan profesional dan produk berkualitas.
+                </p>
+                <div class="hero-buttons">
+                    <a href="https://wa.me/6281234567890" target="_blank" class="btn btn-primary btn-lg">
+                        <i class="fa-brands fa-whatsapp"></i> Booking Sekarang
+                    </a>
+                    <a href="#paket" class="btn btn-outline btn-lg">
+                        Lihat Paket <i class="fa-solid fa-arrow-right"></i>
                     </a>
                 </div>
-                <div class="hero-image-wrapper">
-                    <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80" alt="Model Kecantikan Segar Glow and Grace Salon" class="hero-img">
+            </div>
+
+            <div class="hero-image-wrapper reveal">
+                <div class="image-glow"></div>
+                <div class="image-card">
+                    <img src="https://i.pinimg.com/736x/25/02/ee/2502ee8f5c459a5697fb53d071683e95.jpg" alt="Glamour Hair Salon Model">
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <!-- Services Section -->
-        <section class="services-section" id="services">
-            <div class="container">
-                <div class="section-title text-center">
-                    <h2>Layanan Kami</h2>
-                    <p>Pilihan perawatan terbaik yang disesuaikan untuk kesegaran dan pesona Anda.</p>
-                </div>
-                <div class="services-grid">
-                    <article class="service-card">
-                        <div class="card-img-box">
-                            <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=600&q=80" alt="Layanan Hair Styling">
-                            <div class="card-icon"><i class="fa-solid fa-scissors"></i></div>
-                        </div>
-                        <div class="card-body">
-                            <h3>Hair Styling</h3>
-                            <p>Potong rambut trendi, pewarnaan penuh warna, hair spa herbal, dan perawatan keratin segar.</p>
-                        </div>
-                    </article>
+    <!-- TENTANG KAMI SECTION -->
+    <section id="tentang" class="tentang">
+        <div class="container tentang-container">
+            <div class="tentang-image reveal">
+                <img src="https://i.pinimg.com/736x/ea/2a/0e/ea2a0ec0eac343d72adae3e1570faf42.jpg" alt="Interior Salon Glamour">
+            </div>
 
-                    <article class="service-card">
-                        <div class="card-img-box">
-                            <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=600&q=80" alt="Layanan Facial Skincare">
-                            <div class="card-icon"><i class="fa-solid fa-sparkles"></i></div>
-                        </div>
-                        <div class="card-body">
-                            <h3>Facial & Skincare</h3>
-                            <p>Perawatan pembersihan dalam untuk wajah glowing, cerah alami, dan tampak sehat berenergi.</p>
-                        </div>
-                    </article>
+            <div class="tentang-content reveal">
+                <span class="section-sub">TENTANG KAMI</span>
+                <h2 class="section-title">
+                    Kecantikan Anda, <br>
+                    <span class="text-pink">Prioritas Kami</span>
+                </h2>
+                <p class="section-desc">
+                    Kami adalah salon kecantikan yang berkomitmen untuk memberikan layanan terbaik dengan sentuhan profesional. Dengan pengalaman dan passion di dunia kecantikan, kami siap membantu Anda tampil lebih percaya diri setiap hari.
+                </p>
 
-                    <article class="service-card">
-                        <div class="card-img-box">
-                            <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=600&q=80" alt="Layanan Manicure Pedicure">
-                            <div class="card-icon"><i class="fa-solid fa-hand-sparkles"></i></div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-sparkles"></i>
                         </div>
-                        <div class="card-body">
-                            <h3>Manicure & Pedicure</h3>
-                            <p>Perawatan kuku estetik dengan cat warna-warni cerah, pembersihan menyeluruh, dan pijat relaksasi.</p>
+                        <h3>Produk Berkualitas</h3>
+                        <p>Menggunakan produk terbaik dan terpercaya.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-user-doctor"></i>
                         </div>
-                    </article>
+                        <h3>Terapis Profesional</h3>
+                        <p>Ditangani oleh tenaga ahli yang berpengalaman.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-shield-heart"></i>
+                        </div>
+                        <h3>Higenis & Nyaman</h3>
+                        <p>Kebersihan dan kenyamanan adalah prioritas kami.</p>
+                    </div>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <!-- Contact & Location Section -->
-        <section class="contact-section" id="contact">
-            <div class="container">
-                <div class="contact-wrapper">
-                    <div class="contact-info-box">
-                        <h2>Hubungi Kami</h2>
-                        <p class="contact-sub">Kunjungi studio kami atau pesan sesi perawatan Anda hari ini.</p>
-                        
-                        <div class="info-list">
-                            <div class="info-item">
-                                <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+    <!-- PAKET LAYANAN SECTION (SLIDER CAROUSEL) -->
+    <section id="paket" class="paket bg-soft">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="section-sub">PAKET LAYANAN</span>
+                <h2 class="section-title">Paket Perawatan <span class="text-pink">Pilihan</span></h2>
+                <p class="section-desc">Pilih paket yang sesuai dengan kebutuhan Anda</p>
+            </div>
+
+            <!-- Swiper Slider Paket -->
+            <div class="swiper swiper-paket reveal">
+                <div class="swiper-wrapper">
+                    
+                    <!-- Slide 1 -->
+                    <div class="swiper-slide">
+                        <div class="paket-card">
+                            <div class="paket-img">
+                                <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&q=80&w=300" alt="Hair Treatment">
+                            </div>
+                            <h3 class="paket-name">Hair Treatment</h3>
+                            <p class="paket-info">Perawatan intensif untuk rambut rusak agar lebih sehat, lembut, dan berkilau.</p>
+                            
+                            <div class="paket-benefits">
+                                <span class="benefit-title">Benefit:</span>
+                                <ul>
+                                    <li><i class="fa-solid fa-check"></i> Rambut lebih lembut & mudah diatur</li>
+                                    <li><i class="fa-solid fa-check"></i> Mencegah/memperbaiki rambut bercabang</li>
+                                    <li><i class="fa-solid fa-check"></i> Mengurangi rambut rontok</li>
+                                </ul>
+                            </div>
+
+                            <div class="paket-price">Rp150.000</div>
+                            <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20booking%20Hair%20Treatment" target="_blank" class="btn btn-primary btn-block">
+                                <i class="fa-brands fa-whatsapp"></i> Booking via WhatsApp
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 (Best Seller) -->
+                    <div class="swiper-slide">
+                        <div class="paket-card featured">
+                            <div class="badge-bestseller">BEST SELLER</div>
+                            <div class="paket-img">
+                                <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&q=80&w=300" alt="Smoothing">
+                            </div>
+                            <h3 class="paket-name">Smoothing / Rebonding</h3>
+                            <p class="paket-info">Rambut lebih lurus, rapi, dan mudah diatur tahan lama.</p>
+                            
+                            <div class="paket-benefits">
+                                <span class="benefit-title">Benefit:</span>
+                                <ul>
+                                    <li><i class="fa-solid fa-check"></i> Rambut lurus alami</li>
+                                    <li><i class="fa-solid fa-check"></i> Mengurangi frizz & mengembang</li>
+                                    <li><i class="fa-solid fa-check"></i> Hasil tahan hingga 3-6 bulan</li>
+                                </ul>
+                            </div>
+
+                            <div class="paket-price">Rp350.000</div>
+                            <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20booking%20Smoothing" target="_blank" class="btn btn-primary btn-block">
+                                <i class="fa-brands fa-whatsapp"></i> Booking via WhatsApp
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="swiper-slide">
+                        <div class="paket-card">
+                            <div class="paket-img">
+                                <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&q=80&w=300" alt="Hair Coloring">
+                            </div>
+                            <h3 class="paket-name">Hair Coloring</h3>
+                            <p class="paket-info">Warna rambut trendy dengan hasil yang natural dan tidak merusak rambut.</p>
+                            
+                            <div class="paket-benefits">
+                                <span class="benefit-title">Benefit:</span>
+                                <ul>
+                                    <li><i class="fa-solid fa-check"></i> Warna lebih tahan lama</li>
+                                    <li><i class="fa-solid fa-check"></i> Rambut tetap sehat & berkilau</li>
+                                    <li><i class="fa-solid fa-check"></i> Konsultasi warna sesuai skin tone</li>
+                                </ul>
+                            </div>
+
+                            <div class="paket-price">Rp250.000</div>
+                            <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20booking%20Hair%20Coloring" target="_blank" class="btn btn-primary btn-block">
+                                <i class="fa-brands fa-whatsapp"></i> Booking via WhatsApp
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Slide 4 -->
+                    <div class="swiper-slide">
+                        <div class="paket-card">
+                            <div class="paket-img">
+                                <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&q=80&w=300" alt="Creambath Spa">
+                            </div>
+                            <h3 class="paket-name">Hair Spa & Creambath</h3>
+                            <p class="paket-info">Relaksasi kulit kepala dengan nutrisi tinggi untuk akar rambut yang kuat.</p>
+                            
+                            <div class="paket-benefits">
+                                <span class="benefit-title">Benefit:</span>
+                                <ul>
+                                    <li><i class="fa-solid fa-check"></i> Pijatan relaksasi bahu & kepala</li>
+                                    <li><i class="fa-solid fa-check"></i> Melancarkan sirkulasi darah</li>
+                                    <li><i class="fa-solid fa-check"></i> Wangi tahan hingga 3 hari</li>
+                                </ul>
+                            </div>
+
+                            <div class="paket-price">Rp180.000</div>
+                            <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20booking%20Hair%20Spa" target="_blank" class="btn btn-primary btn-block">
+                                <i class="fa-brands fa-whatsapp"></i> Booking via WhatsApp
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Slider Controls -->
+                <div class="slider-controls">
+                    <div class="swiper-button-prev prev-paket"></div>
+                    <div class="swiper-pagination pagination-paket"></div>
+                    <div class="swiper-button-next next-paket"></div>
+                </div>
+            </div>
+
+            <div class="text-center mt-4 reveal">
+                <a href="https://wa.me/6281234567890" target="_blank" class="btn btn-outline btn-rounded">
+                    Lihat Semua Paket <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONI SECTION (SLIDER CAROUSEL) -->
+    <section id="testimoni" class="testimoni">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="section-sub">TESTIMONI</span>
+                <h2 class="section-title">Apa Kata <span class="text-pink">Mereka?</span></h2>
+            </div>
+
+            <!-- Swiper Slider Testimoni -->
+            <div class="swiper swiper-testi reveal">
+                <div class="swiper-wrapper">
+                    
+                    <div class="swiper-slide">
+                        <div class="testi-card">
+                            <div class="quote-mark">“</div>
+                            <p class="testi-text">
+                                Pelayanannya ramah, hasilnya memuaskan! Rambut jadi lembut dan wangi. Pasti langganan terus!
+                            </p>
+                            <div class="testi-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="testi-user">
+                                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=120" alt="Dewi Sartika">
                                 <div>
-                                    <strong>Lokasi</strong>
-                                    <p>Jl. Kecantikan Utama No. 45, Bantul, Yogyakarta</p>
+                                    <h4>Dewi Sartika</h4>
+                                    <span>Pelanggan Setia</span>
                                 </div>
                             </div>
-                            <div class="info-item">
-                                <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="testi-card">
+                            <div class="quote-mark">“</div>
+                            <p class="testi-text">
+                                Smoothing-nya natural banget, nggak kaku rambut kaku. Salon favorit banget!
+                            </p>
+                            <div class="testi-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="testi-user">
+                                <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&q=80&w=120" alt="Anisa Rahma">
                                 <div>
-                                    <strong>Telepon & WhatsApp</strong>
+                                    <h4>Anisa Rahma</h4>
+                                    <span>Pelanggan Setia</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="testi-card">
+                            <div class="quote-mark">“</div>
+                            <p class="testi-text">
+                                Tempatnya bersih, nyaman, dan terapisnya benar-benar profesional. Recommended!
+                            </p>
+                            <div class="testi-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="testi-user">
+                                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=120" alt="Nadia Putri">
+                                <div>
+                                    <h4>Nadia Putri</h4>
+                                    <span>Pelanggan Setia</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="testi-card">
+                            <div class="quote-mark">“</div>
+                            <p class="testi-text">
+                                Cat rambut di sini hasilnya selalu pas sama yang aku mau. Warna halus dan nggak merusak rambut.
+                            </p>
+                            <div class="testi-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="testi-user">
+                                <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&q=80&w=120" alt="Rina Wijaya">
+                                <div>
+                                    <h4>Rina Wijaya</h4>
+                                    <span>Pelanggan Setia</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="swiper-pagination pagination-testi"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION (SAMA SEPERTI GAMBAR 1) -->
+    <section id="faq" class="faq bg-soft">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="section-sub">FAQ</span>
+                <h2 class="section-title">Pertanyaan yang <span class="text-pink">Sering Diajukan</span></h2>
+            </div>
+
+            <div class="faq-grid reveal">
+                <!-- FAQ 1 (Default Active) -->
+                <div class="faq-item active">
+                    <button class="faq-header">
+                        <span>Apakah saya perlu reservasi sebelum datang?</span>
+                        <span class="faq-toggle">-</span>
+                    </button>
+                    <div class="faq-body">
+                        Ya, kami sangat menyarankan reservasi terlebih dahulu untuk memastikan ketersediaan waktu dan mendapatkan layanan terbaik. Anda bisa booking melalui WhatsApp.
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="faq-item">
+                    <button class="faq-header">
+                        <span>Berapa lama durasi setiap perawatan?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-body">
+                        Durasi bervariasi tergantung jenis perawatan. Hair treatment berkisar 45-60 menit, sedangkan Smoothing atau Hair Coloring membutuhkan waktu sekitar 2 hingga 3 jam.
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="faq-item">
+                    <button class="faq-header">
+                        <span>Apakah produk yang digunakan aman?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-body">
+                        Sangat aman. Seluruh produk yang kami gunakan sudah terdaftar BPOM dan teruji secara klinis tidak merusak kesehatan rambut maupun kulit kepala.
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="faq-item">
+                    <button class="faq-header">
+                        <span>Apakah ada paket perawatan untuk pengantin?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-body">
+                        Ya, kami memiliki paket khusus Bridal Beauty Package. Silakan hubungi Customer Service kami via WhatsApp untuk mendapatkan katalog penawaran detailnya.
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="faq-item">
+                    <button class="faq-header">
+                        <span>Metode pembayaran apa saja yang tersedia?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-body">
+                        Kami menerima pembayaran Tunai (Cash), Transfer Bank, QRIS (Gopay, OVO, Dana, ShopeePay), serta Kartu Debit/Kredit.
+                    </div>
+                </div>
+
+                <!-- FAQ 6 -->
+                <div class="faq-item">
+                    <button class="faq-header">
+                        <span>Apakah bisa datang tanpa reservasi?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-body">
+                        Bisa (Walk-in), namun tergantung ketersediaan tempat dan terapis saat Anda datang. Kami tetap merekomendasikan booking terlebih dahulu.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INFORMASI KONTAK SECTION (DIGANTI SAMA PERSIS SEPERTI GAMBAR 1) -->
+    <section id="kontak" class="kontak">
+        <div class="container">
+            <div class="kontak-box reveal">
+                <div class="kontak-grid">
+                    
+                    <!-- Left Info -->
+                    <div class="kontak-info">
+                        <span class="pill-tag-pink">HUBUNGI KAMI</span>
+                        <h2 class="kontak-title">Informasi Kontak</h2>
+
+                        <div class="info-list">
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div class="info-text">
+                                    <h4>Lokasi</h4>
+                                    <p>JL. Kecantikan Utama No. 45,<br>Bantul, Yogyakarta</p>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div class="info-text">
+                                    <h4>Telepon & WhatsApp</h4>
                                     <p>+62 812-3456-7890</p>
                                 </div>
                             </div>
+
                             <div class="info-item">
-                                <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
-                                <div>
-                                    <strong>Jam Operasional</strong>
+                                <div class="info-icon">
+                                    <i class="fa-regular fa-clock"></i>
+                                </div>
+                                <div class="info-text">
+                                    <h4>Jam Operasional</h4>
                                     <p>Senin - Minggu: 09.00 - 20.00 WIB</p>
                                 </div>
                             </div>
                         </div>
 
-                        <div class="social-box">
+                        <div class="socials-wrapper">
                             <span>Media Sosial:</span>
                             <div class="social-links">
-                                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
-                                <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                                <a href="#" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="#" class="social-btn"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="#" class="social-btn"><i class="fa-brands fa-tiktok"></i></a>
                             </div>
                         </div>
                     </div>
 
-                    <div class="map-box">
-                        <iframe src="https://www.google.com/maps/embed?pb=!11m18!1m12!1m3!1d3952.123456789!2d110.360000!3d-7.890000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zN8KwNTMnMjQuMCJTIDExMMKwMjEnMzYuMCJF!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid" allowfullscreen="" loading="lazy" title="Google Maps Lokasi Glow & Grace Beauty Salon"></iframe>
+                    <!-- Right Map -->
+                    <div class="kontak-map">
+                        <div class="map-wrapper">
+                            <iframe 
+                                title="Google Maps Location"
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3952.0915998188147!2d110.3297125!3d-7.8855474!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a57a075d5069b%3A0x402778370a67280!2sBantul%2C%20Bantul%20Regency%2C%20Special%20Region%20of%20Yogyakarta!5e0!3m2!1sen!2sid!4v1700000000000!5m2!1sen!2sid" 
+                                loading="lazy">
+                            </iframe>
+                            <a href="https://maps.google.com" target="_blank" class="map-badge">
+                                Buka di Maps <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
                     </div>
+
                 </div>
             </div>
-        </section>
-    </main>
+        </div>
+    </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container footer-content">
-            <div class="footer-brand">
-                <i class="fa-solid fa-leaf"></i> Glow & Grace Beauty Salon
+    <!-- BANNER CTA SECTION (DARI GAMBAR 1) -->
+    <section class="banner-cta">
+        <div class="container">
+            <div class="cta-box reveal">
+                <div class="cta-content">
+                    <span class="cta-tag">BOOKING SEKARANG</span>
+                    <h2>Siap Tampil Cantik Hari Ini?</h2>
+                    <p>Booking sekarang via WhatsApp dan dapatkan penawaran spesial untuk Anda!</p>
+                </div>
+                <div class="cta-action">
+                    <a href="https://wa.me/6281234567890" target="_blank" class="btn btn-white">
+                        <i class="fa-brands fa-whatsapp text-pink"></i> Booking via WhatsApp
+                    </a>
+                </div>
             </div>
-            <p>&copy; <span id="year"></span> Glow & Grace Beauty Salon. All Rights Reserved.</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <div class="logo-icon">
+                            <i class="fa-solid fa-spa"></i>
+                        </div>
+                        <div class="logo-text">
+                            <span class="brand-name">Glamour</span>
+                            <span class="brand-sub">BEAUTY SALON</span>
+                        </div>
+                    </a>
+                    <p>Salon kecantikan dan perawatan rambut terbaik untuk Anda. Tampil cantik, percaya diri setiap hari.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-btn"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="social-btn"><i class="fa-brands fa-tiktok"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="#beranda">Beranda</a></li>
+                        <li><a href="#tentang">Tentang Kami</a></li>
+                        <li><a href="#paket">Paket</a></li>
+                        <li><a href="#testimoni">Testimoni</a></li>
+                        <li><a href="#kontak">Kontak</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Jam Operasional</h4>
+                    <ul>
+                        <li><strong>Senin - Sabtu</strong><br>09.00 - 20.00 WIB</li>
+                        <li><strong>Minggu</strong><br>09.00 - 20.00 WIB</li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Kontak</h4>
+                    <ul class="contact-list">
+                        <li><i class="fa-solid fa-phone"></i> 0812-3456-7890</li>
+                        <li><i class="fa-regular fa-envelope"></i> halo@glamoursalon.com</li>
+                        <li><i class="fa-solid fa-location-dot"></i> JL. Kecantikan Utama No. 45, Bantul, Yogyakarta</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Glamour Beauty Salon. All rights reserved.</p>
+            </div>
         </div>
     </footer>
 
-    <!-- Floating WhatsApp Button -->
-    <a href="https://wa.me/6281234567890?text=Halo%20Glow%20%26%20Grace,%20saya%20ingin%20bertanya%20tentang%20perawatan." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Hubungi via WhatsApp">
-        <i class="fa-brands fa-whatsapp"></i>
-    </a>
-
-    <!-- JS External -->
-    <script src="main.js"></script>
+    <!-- Swiper.js JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    
+    <!-- External JS -->
+    <script src="script.js"></script>
 </body>
 </html>
